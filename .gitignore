@@ -1,0 +1,14 @@
+#venv
+.venvvenv
+.env
+#python
+__pycache__
+
+
+*.pyc
+
+
+#log
+*.log
+#database
+notes.json
